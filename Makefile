@@ -1,8 +1,10 @@
-all: README.md
-
 README.md: guessinggame.sh
-	echo "# Guessing Game Project" > README.md
-	echo "" >> README.md
-	echo "This file was generated on $$(date)" >> README.md
-	echo "" >> README.md
-	echo "The guessinggame.sh script has $$(wc -l < guessinggame.sh) lines of code." >> README.md
+echo "# Guessing Game" > README.md
+echo "" >> README.md
+echo "Make run on: $$(date)" >> README.md
+echo "" >> README.md
+echo "Number of lines in guessinggame.sh: $$(wc -l < guessinggame.sh)" >> README.md
+
+.PHONY: clean 
+clean:
+   rm -f README.md
